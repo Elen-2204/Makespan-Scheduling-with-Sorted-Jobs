@@ -1,0 +1,9 @@
+# Scheduling engine: standard library only (Python >= 3.10)
+# Tests
+pytest>=7
+# Stage 3: experiments analysis and interactive app
+pandas>=2.2
+matplotlib>=3.8
+tabulate>=0.9
+streamlit>=1.50
+plotly>=5.20

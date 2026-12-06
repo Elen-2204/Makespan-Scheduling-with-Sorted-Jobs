@@ -1,0 +1,4 @@
+instance,n,m,orders,opt,opt_proven,LPT,SPT,random_min,random_median,random_max,random_mean_ratio,orders_worse_than_LPT_%,orders_equal_LPT_%,orders_better_than_LPT_%,orders_optimal_%
+D|Exp(50)|n=100|m=10,100,10,200,504,True,504,675,530,594.5,729,1.1972420634920635,100.0,0.0,0.0,0.0
+"D|U(1,100)|n=25|m=10",25,10,200,147,True,155,181,155,179.0,213,1.2287414965986394,99.5,0.5,0.0,0.0
+"D|U(1,100)|n=30|m=5",30,5,200,349,True,349,383,357,382.0,419,1.09878223495702,100.0,0.0,0.0,0.0

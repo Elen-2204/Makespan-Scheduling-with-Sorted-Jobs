@@ -1,0 +1,5 @@
+cell,instances,bnb_proven,ga_beat_bnb_time_limited
+"m=10, n=25",10,10,0
+"m=10, n=50",10,9,1
+"m=3, n=15",10,10,0
+"m=3, n=8",10,10,0
